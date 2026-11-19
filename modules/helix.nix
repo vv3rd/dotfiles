@@ -1,11 +1,12 @@
 {
   pkgs,
   lib,
-  # inputs,
+  inputs,
   ...
 }:
 let
   git-lines = pkgs.callPackage ../apps/git-lines { };
+  system = pkgs.stdenv.hostPlatform.system;
 in
 {
   home.packages = [
@@ -15,7 +16,7 @@ in
 
   programs.helix = {
     enable = true;
-    # package = inputs.helix.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    package = inputs.helix.packages.${system}.default;
 
     settings = {
       theme = "everforest_dark";
