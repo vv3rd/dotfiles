@@ -106,8 +106,8 @@ in
       {
         language-server = {
           ts = with pkgs; {
-            command = "${typescript-language-server}/bin/typescript-language-server";
-            args = [ "--stdio" ];
+            command = lib.getExe typescript-go;
+            args = ["--lsp" "--stdio"];
           };
           css = {
             command = vscode "css";
