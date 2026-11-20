@@ -45,7 +45,7 @@
     };
     colorScheme = "dark";
     cursorTheme = {
-      package = pkgs.lyra-cursors;
+      package = pkgs.vimix-cursors;
       name = "Vimix-cursors";
       size = 32;
     };
