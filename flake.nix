@@ -31,7 +31,10 @@
     };
 
     ttywrap.url = "github:vv3rd/ttywrap";
+
     kakansi.url = "github:eraserhd/kak-ansi";
+    kak-lsp.url = "path:/home/odmin/Code/forks/kak-lsp";
+    kak-lsp.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =

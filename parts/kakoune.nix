@@ -25,12 +25,13 @@
           [
             zed
             pkgs.kakoune
-            pkgs.kakoune-lsp
             pkgs.kakoune-cr
             pkgs.kak-tree-sitter
             pkgs.vtsls
             inputs.ttywrap.packages.${system}.default
             inputs.kakansi.packages.${system}.default
+            inputs.kak-lsp.packages.${system}.default
+            # pkgs.kakoune-lsp
           ]
           ++ tools;
       };
