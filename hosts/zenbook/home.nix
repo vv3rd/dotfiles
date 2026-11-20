@@ -33,17 +33,17 @@
   gtk = {
     enable = true;
     theme = {
-      package = pkgs.everforest-gtk-theme;
-      name = "Everforest-Dark";
+      package = pkgs.kanagawa-gtk-theme;
+      name = "Kanagawa-BL";
     };
     gtk2.theme = config.gtk.theme;
     gtk3.theme = config.gtk.theme;
     gtk4.theme = config.gtk.theme;
-    iconTheme.name = "Everforest-Dark";
+    iconTheme.name = "Kanagawa-BL";
     colorScheme = "dark";
     cursorTheme = {
-      package = pkgs.bibata-cursors;
-      name = "Bibata-Original-Classic";
+      package = pkgs.lyra-cursors;
+      name = "LyraG Cursors";
       size = 32;
     };
   };
