@@ -5,6 +5,7 @@
       inputs,
       pkgs,
       user,
+      lib,
       ...
     }:
     {
@@ -55,6 +56,7 @@
         config = {
           niri = {
             default = [ "gnome" ];
+            "org.freedesktop.impl.portal.FileChooser" = lib.mkForce ["termfilechooser" "gtk" "gnome"];
             "org.freedesktop.impl.portal.ScreenCast" = ["niri-autoselect" "gnome"];
             "org.freedesktop.impl.portal.Screenshot" = "gnome;gtk;wlr";
           };
@@ -63,6 +65,7 @@
           xdg-desktop-portal-gnome
           xdg-desktop-portal-gtk
           xdg-desktop-portal-wlr
+          xdg-desktop-portal-termfilechooser
         ];
       };
     };
