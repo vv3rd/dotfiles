@@ -170,23 +170,6 @@
         "type": "github"
       }
     },
-    "kak-lsp": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795166563,
-        "narHash": "sha256-r225YaR4aQPFmUIQam/Ba8tzRSkn4zmWUtvR1VFCYm8=",
-        "path": "/home/odmin/Code/forks/kak-lsp",
-        "type": "path"
-      },
-      "original": {
-        "path": "/home/odmin/Code/forks/kak-lsp",
-        "type": "path"
-      }
-    },
     "kakansi": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -412,7 +395,6 @@
         "helix": "helix",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
-        "kak-lsp": "kak-lsp",
         "kakansi": "kakansi",
         "niri-autoselect-portal": "niri-autoselect-portal",
         "niri-scratchpad": "niri-scratchpad",

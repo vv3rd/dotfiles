@@ -30,8 +30,8 @@
             pkgs.vtsls
             inputs.ttywrap.packages.${system}.default
             inputs.kakansi.packages.${system}.default
-            inputs.kak-lsp.packages.${system}.default
-            # pkgs.kakoune-lsp
+            # inputs.kak-lsp.packages.${system}.default
+            pkgs.kakoune-lsp
           ]
           ++ tools;
       };
