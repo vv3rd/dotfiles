@@ -39,7 +39,7 @@
     gtk2.theme = config.gtk.theme;
     gtk3.theme = config.gtk.theme;
     gtk4.theme = config.gtk.theme;
-    iconTheme.name = "Kanagawa-BL";
+    iconTheme.name = "Kanagawa";
     colorScheme = "dark";
     cursorTheme = {
       package = pkgs.lyra-cursors;
