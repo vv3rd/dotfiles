@@ -46,7 +46,7 @@
     colorScheme = "dark";
     cursorTheme = {
       package = pkgs.lyra-cursors;
-      name = "LyraG Cursors";
+      name = "LyraY-cursors";
       size = 32;
     };
   };
