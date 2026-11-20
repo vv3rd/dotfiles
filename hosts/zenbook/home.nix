@@ -84,7 +84,7 @@
     server.enable = true;
     settings = {
       main = {
-        font = "Hack Nerd Font Mono:size=12";
+        font = "GeistMono Nerd Font:size=12";
       };
       scrollback = {
         lines = 20000;
