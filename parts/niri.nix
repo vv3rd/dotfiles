@@ -55,7 +55,7 @@
         enable = true;
         config = {
           niri = {
-            default = [ "gnome" ];
+            default = [ "gkt" ];
             "org.freedesktop.impl.portal.FileChooser" = lib.mkForce ["termfilechooser" "gtk" "gnome"];
             "org.freedesktop.impl.portal.ScreenCast" = ["niri-autoselect" "gnome"];
             "org.freedesktop.impl.portal.Screenshot" = "gnome;gtk;wlr";
