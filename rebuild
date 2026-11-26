@@ -8,5 +8,5 @@ git add .
 sudo nixos-rebuild switch --flake ~/Machine/#zenbook --accept-flake-config
 GEN=$(nixos-rebuild list-generations --json | \
     jq -r '.[] | select(.current) | ["Generation #", .generation] | join("")')
-git commit -am "$GEN"
+git commit -m "$GEN" --allow-empty
 popd
