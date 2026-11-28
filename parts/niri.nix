@@ -24,7 +24,7 @@
       };
 
       services.getty = {
-        autologinOnce = true;
+        autologinOnce = false;
         autologinUser = user;
       };
 
