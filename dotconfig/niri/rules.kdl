@@ -12,9 +12,14 @@ window-rule {
 
 window-rule {
     match at-startup=true app-id="firefox|vivaldi|qutebrowser"
-    open-on-workspace "primary"
+    open-on-workspace "main"
     open-focused false
     default-column-width { proportion 0.78; }
+}
+
+/- window-rule {
+    match app-id="firefox"
+    draw-border-with-background false
 }
 
 window-rule {
@@ -24,7 +29,7 @@ window-rule {
 
 window-rule {
     match at-startup=true app-id="thunderbird|org.telegram.desktop"
-    open-on-workspace "social"
+    open-on-workspace "chat"
     open-focused false
 }
 
@@ -35,7 +40,7 @@ window-rule {
 
 window-rule {
     match at-startup=true title="btop|htop|nvtop"
-    open-on-workspace "dashboard"
+    open-on-workspace "dash"
     open-maximized-to-edges true
     open-focused false
 }
@@ -65,7 +70,7 @@ window-rule {
     match title="is sharing your screen."
 	open-focused false
 	open-floating false
-	open-on-workspace "scratch"
+	open-on-workspace "temp"
 }
 
 window-rule {

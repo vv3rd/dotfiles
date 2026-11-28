@@ -1,6 +1,7 @@
 
 include "keys.kdl"
 include "rules.kdl"
+include "noctalia.kdl"
 
 environment {
     DISPLAY ":0"
@@ -10,14 +11,15 @@ spawn-at-startup "noctalia"
 
 spawn-at-startup "firefox"
 spawn-at-startup "Telegram"
-spawn-at-startup "footclient --title 'htop' htop"
+spawn-at-startup "foot" "htop"
+spawn-at-startup "foot" "nvtop"
 
-workspace "scratch"
-workspace "dashboard"
-workspace "primary"
-workspace "social"
+workspace "temp"
+workspace "dash"
+workspace "main"
+workspace "chat"
 
-gestures { hot-corners { bottom-right; }; }
+gestures { hot-corners { top-left; }; }
 
 switch-events { lid-close { spawn "noctalia" "msg" "session" "lock"; }; }
 
@@ -30,8 +32,8 @@ prefer-no-csd
 screenshot-path "~/Pictures/Screenshots/%b_%Y/Screenshot-%a_%d-%H:%M.png"
 
 cursor {
-    xcursor-theme "Bibata-Original-Classic"
-    xcursor-size 32
+    xcursor-theme "Vimix-cursors"
+    xcursor-size 36
 }
 
 input {
@@ -55,16 +57,16 @@ input {
 }
 
 window-rule {
-    geometry-corner-radius 4
+    geometry-corner-radius 0
     // geometry-corner-radius 0
     clip-to-geometry true
 }
 
 layout {
-    gaps 8
+    gaps 24
     // gaps 0
 
-    center-focused-column "on-overflow"
+    center-focused-column "never" // never | always | on-overflow
 
     preset-column-widths {
         proportion 0.78
@@ -92,12 +94,20 @@ layout {
         // position "right"
     }
 
-    focus-ring {
-		off
-    }
     border {
-        width 1
-        active-gradient from="#1f1f28" to="#6a9589" angle=180
+	    // on
+        off
+        width 2
+        active-gradient from="#1f1f28" to="#6a9589" angle=135 in="oklch shorter hue"
+        urgent-color "#D699B6"
+        urgent-gradient from="#2d353b" to="#D699B6" angle=180
+        inactive-color "#1f1f28"
+    }
+    focus-ring {
+        on
+        // off
+        width 3
+        active-gradient from="#1f1f28" to="#6a9589" angle=135 in="oklch shorter hue"
         urgent-color "#D699B6"
         urgent-gradient from="#2d353b" to="#D699B6" angle=180
         inactive-color "#1f1f28"

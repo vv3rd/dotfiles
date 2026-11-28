@@ -38,43 +38,43 @@ binds {
          spawn "footclient";
     }
     Mod+T hotkey-overlay-title="Quick terminal" {
-         spawn-sh "nscratch -s scratchterm --title scratchterm";
+         spawn-sh "NS_WORKSPACE=temp nscratch -s scratchterm --title scratchterm";
     }
     Mod+E hotkey-overlay-title="File manager" {
          spawn "thunar";
     }
-    Ctrl+Alt+Mod+V hotkey-overlay-title="Cast focused window" {
-         spawn-sh "niri msg action set-dynamic-cast-window --id $(niri msg --json focused-window | jq .id)";
+    Mod+Ctrl+C hotkey-overlay-title="Cast focused window" {
+         spawn-sh "niri msg action set-dynamic-cast-window --id $(niri msg --json pick-window | jq '.id')";
+    }
+    Mod+Ctrl+M hotkey-overlay-title="Cast current monitor" {
+         spawn-sh "niri msg action set-dynamic-cast-monitor";
     }
 
-    // ================================================================================
-    // Vicinae
-    // ================================================================================
 
+    // ================================================================================
+    // Noctalia
+    // ================================================================================
+ 
     Mod+Space hotkey-overlay-title="Open launcher" repeat=false {
          spawn "noctalia" "msg" "panel-toggle" "launcher";
     }
 
-    Mod+B hotkey-overlay-title="Bluetooth menu" {
-         spawn "vicinae" "vicinae://extensions/Gelei/bluetooth/devices" ;
-    }
+    // Mod+B hotkey-overlay-title="Bluetooth menu" {
+    //      spawn "noctalia" "msg" "panel-toggle" "control-center" "bluetooth";
+    // }
 
     Mod+V hotkey-overlay-title="Clipboard" {
-         spawn "vicinae" "vicinae://extensions/vicinae/clipboard/history";
+         spawn "noctalia" "msg" "panel-toggle" "clipboard";
     }
 
     Mod+M hotkey-overlay-title="Switch windows" {
          spawn "noctalia" "msg" "panel-toggle" "launcher" "/win ";
     }
 
-    // ================================================================================
-    // Noctalia
-    // ================================================================================
- 
-    Ctrl+Mod+B hotkey-overlay-title="Show/hide topbar" {
+    Mod+Ctrl+B hotkey-overlay-title="Show/hide topbar" {
         spawn "noctalia" "msg" "bar-toggle";
     }
-    Ctrl+Mod+Q hotkey-overlay-title="Lock screen" {
+    Mod+Ctrl+Q hotkey-overlay-title="Lock screen" {
         spawn "noctalia" "msg" "session" "lock";
     }
 
@@ -202,7 +202,7 @@ binds {
     // Screenshots TODO: replace with grim + slurp
     // ================================================================================
 
-    Mod+Shift+S { screenshot; }
+    Mod+Shift+S { spawn "noctalia" "msg" "screenshot-region" "--annotate" "--no-save-to-file"; }
     Ctrl+Print  { screenshot-screen; }
     Alt+Print   { screenshot-window; }
 
