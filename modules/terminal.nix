@@ -197,6 +197,7 @@ in
         skipped = "! git ls-files -v | grep '^S' | cut -c3-";
         bl = "branch --format='%(refname:short)'";
         br = "branch -r --format='%(refname:lstrip=3)'";
+        drop = "!git reset HEAD --hard && git clean -f";
       };
     };
   };
