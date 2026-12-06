@@ -32,6 +32,7 @@
             inputs.kakansi.packages.${system}.default
             # inputs.kak-lsp.packages.${system}.default
             pkgs.kakoune-lsp
+            pkgs.nixfmt
           ]
           ++ tools;
       };
