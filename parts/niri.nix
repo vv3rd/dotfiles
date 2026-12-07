@@ -23,10 +23,10 @@
         useNautilus = false;
       };
 
-      services.getty = {
-        autologinOnce = false;
-        autologinUser = user;
-      };
+      # services.getty = {
+      #   autologinOnce = false;
+      #   autologinUser = user;
+      # };
 
       environment.systemPackages =
         let
