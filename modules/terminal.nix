@@ -171,6 +171,8 @@ in
         bindkey "^E" edit-command-line
         bindkey "^[[1;5C" forward-word
         bindkey "^[[1;5D" backward-word
+        bindkey '^[[F' end-of-line
+        bindkey '^[[H' beginning-of-line
 
         ${builtins.readFile ../dotconfig/foot/zsh-integration}
       '';
