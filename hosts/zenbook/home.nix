@@ -32,13 +32,13 @@
 
   gtk = {
     enable = true;
-    theme = {
-      package = pkgs.kanagawa-gtk-theme;
-      name = "Kanagawa-BL";
-    };
-    gtk2.theme = config.gtk.theme;
-    gtk3.theme = config.gtk.theme;
-    gtk4.theme = config.gtk.theme;
+    # theme = {
+    #   package = pkgs.kanagawa-gtk-theme;
+    #   name = "Kanagawa-BL";
+    # };
+    # gtk2.theme = config.gtk.theme;
+    # gtk3.theme = config.gtk.theme;
+    # gtk4.theme = config.gtk.theme;
     iconTheme = {
         package = pkgs.kanagawa-icon-theme;
     	name = "Kanagawa";
