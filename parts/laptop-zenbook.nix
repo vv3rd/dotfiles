@@ -16,7 +16,7 @@
     }:
     {
       imports = [
-        ../hardware/zenbook.nix
+        inputs.hardware.configuration
         inputs.home-manager.nixosModules.default
       ];
 
