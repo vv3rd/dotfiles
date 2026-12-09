@@ -33,7 +33,7 @@
 
     strata = {
       url = "github:lgse/strata/v1.3.0";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "unstable";
     };
   };
 

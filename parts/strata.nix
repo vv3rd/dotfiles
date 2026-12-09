@@ -16,12 +16,12 @@
     in
     {
       environment.systemPackages = [ strata ];
-      # xdg.portal.enable = true;
-      # xdg.portal.extraPortals = [ strata.fileChooserPortal ];
-      # xdg.portal.config.common."org.freedesktop.impl.portal.FileChooser" = [
-      #   "strata"
-      #   "gnome"
-      # ];
+      xdg.portal.enable = true;
+      xdg.portal.extraPortals = [ strata.fileChooserPortal ];
+      xdg.portal.config.common."org.freedesktop.impl.portal.FileChooser" = [
+        "strata"
+        "gnome"
+      ];
 
       services.dbus.packages = [ strata.fileManagerService ];
 
