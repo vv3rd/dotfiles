@@ -28,6 +28,11 @@
       #   autologinUser = user;
       # };
 
+      qt = {
+          enable = true;
+          platformTheme = "qt5ct";
+      };
+
       environment.systemPackages =
         let
           system = pkgs.stdenv.hostPlatform.system;
