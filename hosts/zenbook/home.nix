@@ -55,6 +55,7 @@
     enable = true;
   };
 
+  # --config-dir
   programs.mpv = {
     enable = true;
     config = {
@@ -66,6 +67,7 @@
     };
   };
 
+  # -C or --config-py
   programs.qutebrowser = {
     enable = true;
     settings = {
