@@ -313,6 +313,7 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "personal": "personal",
+        "strata": "strata",
         "unstable": "unstable"
       }
     },
@@ -334,6 +335,27 @@
       "original": {
         "owner": "oxalica",
         "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "strata": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796622779,
+        "narHash": "sha256-IzwmQkCfshmQChH0rb5g+qqXWh7v8hZ1y6Yc54rXDw4=",
+        "owner": "lgse",
+        "repo": "strata",
+        "rev": "452880666a43a27dacbb080b9a36e6b7e6ec6815",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lgse",
+        "ref": "v1.3.0",
+        "repo": "strata",
         "type": "github"
       }
     },

@@ -30,6 +30,11 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
+
+    strata = {
+      url = "github:lgse/strata/v1.3.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -37,7 +42,7 @@
     inputs.flake-parts.lib.mkFlake { inherit inputs; } (
       {
         systems = [
-          "x86-64_linux"
+          "x86_64-linux"
           "aarch64-linux"
         ];
         flake.modules = { };
