@@ -25,8 +25,6 @@
             pkgs.kakoune
             pkgs.kakoune-cr
             pkgs.kak-tree-sitter
-            pkgs.vtsls
-            # inputs.kak-lsp.packages.${system}.default
             pkgs.kakoune-lsp
             pkgs.nixfmt
           ]
