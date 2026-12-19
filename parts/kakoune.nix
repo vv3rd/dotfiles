@@ -22,6 +22,7 @@
             kakoune = pkgs.kakoune.override {
               plugins = with pkgs.kakounePlugins; [
                 kak-ansi
+                kakoune-buffers
               ];
             };
           in
