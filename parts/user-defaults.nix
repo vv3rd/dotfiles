@@ -1,7 +1,7 @@
 { inputs, ... }:
 {
   include.nixos.${inputs.personal.host}.module =
-    { pkgs, ... }:
+    { pkgs, lib, ... }:
     {
       environment.sessionVariables = {
         TERMINAL = "${pkgs.foot}/bin/footclient";
