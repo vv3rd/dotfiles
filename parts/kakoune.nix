@@ -19,15 +19,18 @@
               ];
 
             zed = pkgs.zed-editor.fhsWithPackages mkTools;
+            kakoune = pkgs.kakoune.override {
+              plugins = with pkgs.kakounePlugins; [
+                kak-ansi
+              ];
+            };
           in
           [
             zed
-            pkgs.kakoune
+            kakoune
             pkgs.kakoune-cr
-            pkgs.kak-tree-sitter
             pkgs.kakoune-lsp
             pkgs.nixfmt
-            pkgs.kakounePlugins.kak-ansi
           ]
           ++ tools;
       };
