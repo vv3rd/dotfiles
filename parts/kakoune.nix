@@ -27,6 +27,7 @@
             pkgs.kak-tree-sitter
             pkgs.kakoune-lsp
             pkgs.nixfmt
+            pkgs.kakounePlugins.kak-ansi
           ]
           ++ tools;
       };
