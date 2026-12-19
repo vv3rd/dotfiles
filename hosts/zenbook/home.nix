@@ -1,12 +1,11 @@
 {
   pkgs,
-  config,
   ...
 }:
 {
   imports = [
     ../../modules/terminal.nix
-    ../../modules/helix.nix
+    # ../../modules/helix.nix
   ];
 
   home.packages = with pkgs; [
