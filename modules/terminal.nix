@@ -95,7 +95,7 @@ in
   };
 
   programs.atuin = {
-    enable = true;
+    enable = false;
     package = inputs.unstable.legacyPackages.${system}.atuin;
     enableZshIntegration = true;
     settings = {
