@@ -94,17 +94,6 @@ in
     enable = true;
   };
 
-  programs.atuin = {
-    enable = false;
-    package = inputs.unstable.legacyPackages.${system}.atuin;
-    enableZshIntegration = true;
-    settings = {
-      update_check = false;
-      style = "compact";
-    };
-    flags = [ "--disable-up-arrow" "--disable-ai" ];
-  };
-
   programs.direnv = {
     enable = true;
     enableZshIntegration = true;
@@ -112,11 +101,6 @@ in
     config = {
       load_dotenv = true;
     };
-  };
-
-  programs.carapace = {
-    enable = false;
-    enableZshIntegration = true;
   };
 
   programs.starship = {
